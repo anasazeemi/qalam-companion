@@ -1,0 +1,571 @@
+[
+  {
+    "title": "al-Aṣl",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "al-Baḥr al-Rāʾiq",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "al-Bidāyah min al-Kifāyah fī al-Hidāyah",
+    "courses": [
+      "THEO-321"
+    ],
+    "disciplines": [
+      "Theology"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "al-Fatāwā al-Hindīyyah",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "al-Hidāyah Sharḥ Bidāyat al-Mubtadī",
+    "courses": [
+      "FIQH-401"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "al-Jāmiʿ li-Aḥkām al-Qurʾān (al-Qurṭubī)",
+    "courses": [
+      "QUR-421"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "al-Kashshāf (al-Zamakhsharī)",
+    "courses": [
+      "QUR-421"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "al-Mabsūṭ",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Al-Mughnī fī Ḍabṭ Asmāʾ al-Rijāl",
+    "courses": [
+      "HDTH-421"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "al-Mukhtār lil-Fatwá",
+    "courses": [
+      "FIQH-301"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "al-Muḥīṭ al-Burhānī",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "al-Qawāʿid al-Fiqhiyyah min al-Majallah",
+    "courses": [
+      "FIQH-422"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "al-Tafsīr al-Kabīr (al-Rāzī)",
+    "courses": [
+      "QUR-421"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "al-Taḥrīr wa-al-Tanwīr (Ibn ʿĀshūr)",
+    "courses": [
+      "QUR-421"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Anwār al-Tanzīl (al-Bayḍāwī)",
+    "courses": [
+      "QUR-421"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Badāʾiʿ al-Ṣanāʾiʿ",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Bidāyat al-Mujtahid wa-Nihāyat al-Muqtaṣid",
+    "courses": [
+      "FIQH-531"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Durūs al-Balāghah",
+    "courses": [
+      "ARAB-321"
+    ],
+    "disciplines": [
+      "Arabic"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Fatḥ al-Qadīr",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Itḥāf al-Maharah",
+    "courses": [
+      "HDTH-421"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Iẓhār al-Asrār",
+    "courses": [
+      "ARAB-301"
+    ],
+    "disciplines": [
+      "Arabic"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Jāmiʿ al-Tirmidhī",
+    "courses": [
+      "HDTH-432"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Kalila wa Dimna",
+    "courses": [
+      "ARAB-431"
+    ],
+    "disciplines": [
+      "Arabic"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Mabādiʾ al-Uṣūl",
+    "courses": [
+      "FIQH-321"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Maintaining the Meaning",
+    "courses": [
+      "QUR-441",
+      "THEO-521"
+    ],
+    "disciplines": [
+      "Qur'an Studies",
+      "Theology"
+    ],
+    "years": [
+      "Year 4",
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Manār al-Anwār fī Uṣūl al-Fiqh",
+    "courses": [
+      "FIQH-421"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Mishkāt al-Maṣābih",
+    "courses": [
+      "HDTH-301",
+      "HDTH-401"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 3",
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Mukhtaṣar Minhāj al-Qaṣidīn",
+    "courses": [
+      "TAZK-501"
+    ],
+    "disciplines": [
+      "Tazkiyah"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Muwaṭṭaʾ Mālik",
+    "courses": [
+      "HDTH-432"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Nuzhat al-Naẓar fī Tawḍīḥ Nukhbat al-Fikr",
+    "courses": [
+      "HDTH-311"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Radd al-Muḥtār",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Sharḥ al-Wiqāyah",
+    "courses": [
+      "FIQH-302"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Sharḥ al-ʿAqāʾid al-Nasafiyyah",
+    "courses": [
+      "THEO-521"
+    ],
+    "disciplines": [
+      "Theology"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Sharḥ Maʿānī al-Āthār",
+    "courses": [
+      "HDTH-531"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Sharḥ ʿUqūd Rasm al-Muftī",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Siyar ʾAʿlām al-Nubalā",
+    "courses": [
+      "HDTH-421"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Sunan al-Nasaʾī",
+    "courses": [
+      "HDTH-432"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Sunan Ibn Mājah",
+    "courses": [
+      "HDTH-432"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Tabyīn al-Ḥaqāʾiq",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Tafsīr al-Jalālayn",
+    "courses": [
+      "QUR-311"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Tafsīr al-Qurʾān al-ʿAẓīm (Ibn Kathīr)",
+    "courses": [
+      "QUR-421"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl",
+    "courses": [
+      "HDTH-421"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Tashīl al-Jazariyyah",
+    "courses": [
+      "QUR-341"
+    ],
+    "disciplines": [
+      "Qur'an Studies"
+    ],
+    "years": [
+      "Year 3"
+    ]
+  },
+  {
+    "title": "Tuḥfat al-Ashrāf",
+    "courses": [
+      "HDTH-421"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 4"
+    ]
+  },
+  {
+    "title": "Uṣūl al-Iftāʾ wa-Ādābuh",
+    "courses": [
+      "FIQH-541"
+    ],
+    "disciplines": [
+      "Fiqh"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Ṣaḥīḥ al-Bukhārī",
+    "courses": [
+      "HDTH-542"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  },
+  {
+    "title": "Ṣaḥīḥ Muslim",
+    "courses": [
+      "HDTH-541"
+    ],
+    "disciplines": [
+      "Hadith"
+    ],
+    "years": [
+      "Year 5"
+    ]
+  }
+]

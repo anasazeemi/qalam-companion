@@ -34,3 +34,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Build & run (production)
+
+On Windows PowerShell, create a production build and start the production server from the project root:
+
+```powershell
+npm run build
+npm run start
+```
+
+If you see the error "Could not find a production build in the '.next' directory", run `npm run build` first to generate the `.next` directory before `npm run start`.

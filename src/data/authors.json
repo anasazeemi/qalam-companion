@@ -2,49 +2,71 @@
   {
     "id": "marghinani",
     "name_ar": "برهان الدين المرغيناني",
-    "name_en": "Burhān al-Dīn al-Marghīnānī",
+    "name_en": "Burhan al-Din al-Marghinani",
     "birth": "530 AH / 1135 CE",
     "death": "593 AH / 1197 CE",
     "birthplace": "Marghinan, Uzbekistan",
     "deathplace": "Samarqand, Uzbekistan",
-    "works": ["Al-Hidāya"],
+    "works": [
+      "Al-Hidaya"
+    ],
     "school": "Hanafi",
-    "coords": [40.47, 71.72]
+    "coords": [
+      40.47,
+      71.72
+    ]
   },
   {
     "id": "nasafi",
     "name_ar": "عبد الله بن أحمد النسفي",
-    "name_en": "‘Abdullāh ibn Aḥmad al-Nasafī",
-    "birth": "710 AH / 1310 CE",
+    "name_en": "Abd Allah ibn Ahmad al-Nasafi",
+    "birth": "701 AH / 1301 CE",
     "death": "710 AH / 1310 CE",
     "birthplace": "Nasaf (modern Qarshi, Uzbekistan)",
     "deathplace": "Samarqand, Uzbekistan",
-    "works": ["Madarik al-Tanzīl", "‘Aqā’id al-Nasafī"],
+    "works": [
+      "Madarik al-Tanzil",
+      "Aqidat al-Nasafiyya"
+    ],
     "school": "Hanafi",
-    "coords": [38.86, 65.79]
+    "coords": [
+      38.86,
+      65.79
+    ]
   },
   {
     "id": "quduri",
-    "name_ar": "أحمد بن محمد القدوري",
-    "name_en": "Abū’l-Ḥusayn Aḥmad ibn Muḥammad al-Qudūrī",
+    "name_ar": "أبو الحسين أحمد بن محمد القدوري",
+    "name_en": "Abu al-Husayn Ahmad ibn Muhammad al-Quduri",
     "birth": "362 AH / 973 CE",
     "death": "428 AH / 1037 CE",
     "birthplace": "Baghdad, Iraq",
     "deathplace": "Baghdad, Iraq",
-    "works": ["Mukhtaṣar al-Qudūrī"],
+    "works": [
+      "Mukhtasar al-Quduri"
+    ],
     "school": "Hanafi",
-    "coords": [33.31, 44.36]
+    "coords": [
+      33.31,
+      44.36
+    ]
   },
   {
     "id": "ibn-rushd",
-    "name_ar": "ابن رشد القرطبي",
-    "name_en": "Ibn Rushd al-Qurtubī (Averroes)",
+    "name_ar": "أبو الوليد محمد بن أحمد بن رشد",
+    "name_en": "Averroes (Ibn Rushd)",
     "birth": "520 AH / 1126 CE",
     "death": "595 AH / 1198 CE",
     "birthplace": "Córdoba, Spain",
     "deathplace": "Marrakesh, Morocco",
-    "works": ["Bidāyat al-Mujtahid", "Tahāfut al-Tahāfut"],
+    "works": [
+      "Bidayat al-Mujtahid",
+      "Tahafut al-Tahafut"
+    ],
     "school": "Maliki",
-    "coords": [37.88, -4.78]
+    "coords": [
+      37.88,
+      -4.78
+    ]
   }
 ]

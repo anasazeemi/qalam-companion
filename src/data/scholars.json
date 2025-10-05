@@ -1,0 +1,186 @@
+[
+  {
+    "id": "quduri",
+    "name": "Abu al-Husayn Ahmad ibn Muhammad al-Quduri",
+    "name_ar": "أبو الحسين أحمد بن محمد القدوري",
+    "lifespan": {
+      "birth": "362 AH / 973 CE",
+      "death": "428 AH / 1037 CE"
+    },
+    "school": "Hanafi",
+    "specialties": ["Fiqh", "Legal Methodology"],
+    "home": "Baghdad, Iraq",
+    "restingPlace": "Baghdad, Iraq",
+    "coords": [33.31, 44.36],
+    "teachers": [],
+    "students": ["marghinani"],
+    "notableWorks": ["mukhtasar-quduri"],
+    "journeys": [
+      {
+        "period": "380s AH",
+        "location": "Baghdad",
+        "note": "Compiled the seminal primer Mukhtasar al-Quduri for students of Hanafi law."
+      }
+    ],
+    "bio": "A foundational Iraqi jurist whose concise manual became the backbone of early Hanafi study circles.",
+    "era": {
+      "start": 980,
+      "end": 1037
+    }
+  },
+  {
+    "id": "marghinani",
+    "name": "Burhan al-Din al-Marghinani",
+    "name_ar": "برهان الدين المرغيناني",
+    "lifespan": {
+      "birth": "530 AH / 1135 CE",
+      "death": "593 AH / 1197 CE"
+    },
+    "school": "Hanafi",
+    "specialties": ["Fiqh", "Comparative Law"],
+    "home": "Marghinan, Uzbekistan",
+    "restingPlace": "Samarqand, Uzbekistan",
+    "coords": [40.47, 71.72],
+    "teachers": ["quduri"],
+    "students": ["ibn-al-humam"],
+    "notableWorks": ["al-hidaya"],
+    "journeys": [
+      {
+        "period": "555 AH",
+        "location": "Bukhara",
+        "note": "Completed advanced readings of Mukhtasar al-Quduri under the scholars of Transoxiana."
+      },
+      {
+        "period": "570 AH",
+        "location": "Samarqand",
+        "note": "Edited the first recension of Al-Hidaya while serving as a mufti."
+      }
+    ],
+    "bio": "Author of Al-Hidaya, the definitive commentary that harmonized Hanafi legal opinions with lived practice across the Muslim world.",
+    "era": {
+      "start": 1150,
+      "end": 1197
+    }
+  },
+  {
+    "id": "nasafi",
+    "name": "Najm al-Din Umar al-Nasafi",
+    "name_ar": "نجم الدين عمر النسفي",
+    "lifespan": {
+      "birth": "461 AH / 1069 CE",
+      "death": "537 AH / 1142 CE"
+    },
+    "school": "Hanafi",
+    "specialties": ["Qur'an Exegesis", "Theology"],
+    "home": "Nasaf (Qarshi, Uzbekistan)",
+    "restingPlace": "Samarqand, Uzbekistan",
+    "coords": [38.86, 65.79],
+    "teachers": ["quduri"],
+    "students": ["marghinani"],
+    "notableWorks": ["madarik", "aqida-nasafiyya"],
+    "journeys": [
+      {
+        "period": "490s AH",
+        "location": "Bukhara",
+        "note": "Refined his Qur'anic exegesis that became Madarik al-Tanzil."
+      },
+      {
+        "period": "510 AH",
+        "location": "Samarqand",
+        "note": "Taught kalam and legal theory to a generation of Hanafi imams."
+      }
+    ],
+    "bio": "A polymath exegete whose concise creed and tafsir remain staples for intermediate seminary study.",
+    "era": {
+      "start": 1090,
+      "end": 1142
+    }
+  },
+  {
+    "id": "ibn-al-humam",
+    "name": "Kamal al-Din Ibn al-Humam",
+    "name_ar": "كمال الدين ابن الهمام",
+    "lifespan": {
+      "birth": "790 AH / 1388 CE",
+      "death": "861 AH / 1457 CE"
+    },
+    "school": "Hanafi",
+    "specialties": ["Fiqh", "Hadith"],
+    "home": "Alexandria, Egypt",
+    "restingPlace": "Cairo, Egypt",
+    "coords": [31.20, 29.92],
+    "teachers": ["marghinani"],
+    "students": ["ibn-abidin"],
+    "notableWorks": ["fath-al-qadir"],
+    "journeys": [
+      {
+        "period": "820 AH",
+        "location": "Cairo",
+        "note": "Served as a mufti while composing Fath al-Qadir as a critical commentary on Al-Hidaya."
+      }
+    ],
+    "bio": "The great Egyptian commentator whose analytical approach bridged Shafi'i and Hanafi evidences for a new era of fiqh synthesis.",
+    "era": {
+      "start": 1410,
+      "end": 1457
+    }
+  },
+  {
+    "id": "ibn-abidin",
+    "name": "Muhammad Amin Ibn Abidin",
+    "name_ar": "محمد أمين ابن عابدين",
+    "lifespan": {
+      "birth": "1198 AH / 1784 CE",
+      "death": "1252 AH / 1836 CE"
+    },
+    "school": "Hanafi",
+    "specialties": ["Fiqh", "Legal Edicts"],
+    "home": "Damascus, Syria",
+    "restingPlace": "Damascus, Syria",
+    "coords": [33.51, 36.29],
+    "teachers": ["ibn-al-humam"],
+    "students": ["thanwi"],
+    "notableWorks": ["radd-al-muhtar"],
+    "journeys": [
+      {
+        "period": "1220 AH",
+        "location": "Damascus",
+        "note": "Issued influential fatawa that later formed the basis of Radd al-Muhtar."
+      }
+    ],
+    "bio": "Grand Mufti of Damascus whose Radd al-Muhtar codified late Ottoman Hanafi practice and remains a reference for contemporary jurists.",
+    "era": {
+      "start": 1800,
+      "end": 1836
+    }
+  },
+  {
+    "id": "thanwi",
+    "name": "Ashraf Ali Thanwi",
+    "name_ar": "أشرف علي التهانوي",
+    "lifespan": {
+      "birth": "1280 AH / 1863 CE",
+      "death": "1362 AH / 1943 CE"
+    },
+    "school": "Hanafi",
+    "specialties": ["Spirituality", "Legal Reform"],
+    "home": "Thana Bhawan, India",
+    "restingPlace": "Thana Bhawan, India",
+    "coords": [29.58, 77.42],
+    "teachers": ["ibn-abidin"],
+    "students": [],
+    "notableWorks": ["bihishti-zewar"],
+    "journeys": [
+      {
+        "period": "1310 AH",
+        "location": "Deoband",
+        "note": "Lectured on Radd al-Muhtar while adapting rulings for the South Asian context."
+      }
+    ],
+    "bio": "A reformer who translated classical Hanafi jurisprudence into practical guidance for modern Muslim households and seekers.",
+    "era": {
+      "start": 1890,
+      "end": 1943
+    }
+  }
+]

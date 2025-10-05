@@ -1,0 +1,861 @@
+[
+  {
+    "id": "mukhtasar-quduri",
+    "title": "Mukhtasar al-Quduri",
+    "title_ar": "مختصر القدوري",
+    "authorId": "quduri",
+    "discipline": "Fiqh",
+    "writtenHijri": 400,
+    "writtenGregorian": 1010,
+    "studiedStage": "Year 1 · Foundations",
+    "summary": "A concise manual outlining the core rulings of Hanafi worship, transactions, family law, and judiciary.",
+    "highlights": [
+      "Memorization text for the first-year fiqh track",
+      "Organized by chapters of worship then muamalat",
+      "Forms the base layer for later comparative analysis"
+    ]
+  },
+  {
+    "id": "al-hidaya",
+    "title": "Al-Hidaya",
+    "title_ar": "الهداية",
+    "authorId": "marghinani",
+    "discipline": "Fiqh",
+    "writtenHijri": 568,
+    "writtenGregorian": 1173,
+    "studiedStage": "Year 3 · Advanced Fiqh",
+    "summary": "A layered commentary that harmonizes the positions of early Hanafi jurists with evidence and practice.",
+    "highlights": [
+      "Primary text for applied legal reasoning",
+      "Highlights difference of opinion and their proofs",
+      "Read alongside modern fatawa for context"
+    ]
+  },
+  {
+    "id": "madarik",
+    "title": "Madarik al-Tanzil",
+    "title_ar": "مدارك التنزيل",
+    "authorId": "nasafi",
+    "discipline": "Qur'an Tafsir",
+    "writtenHijri": 510,
+    "writtenGregorian": 1116,
+    "studiedStage": "Year 2 · Tafsir",
+    "summary": "A concise yet rich tafsir focusing on linguistic precision and juristic inference.",
+    "highlights": [
+      "Balances between literal meaning and juristic application",
+      "Pairs well with thematic tafsir presentations"
+    ]
+  },
+  {
+    "id": "aqida-nasafiyya",
+    "title": "Al-`Aqidah al-Nasafiyyah",
+    "title_ar": "العقيدة النسفية",
+    "authorId": "nasafi",
+    "discipline": "Theology",
+    "writtenHijri": 520,
+    "writtenGregorian": 1126,
+    "studiedStage": "Year 1 · Creed",
+    "summary": "A succinct primer on Maturidi creed that anchors later kalam discussions.",
+    "highlights": [
+      "Memorized with commentary by al-Taftazani",
+      "Frames the theological vocabulary used in higher texts"
+    ]
+  },
+  {
+    "id": "fath-al-qadir",
+    "title": "Fath al-Qadir",
+    "title_ar": "فتح القدير",
+    "authorId": "ibn-al-humam",
+    "discipline": "Fiqh Commentary",
+    "writtenHijri": 850,
+    "writtenGregorian": 1446,
+    "studiedStage": "Post-Grad · Research",
+    "summary": "A critical super-commentary on Al-Hidaya that interrogates evidences across madhahib.",
+    "highlights": [
+      "Model text for comparative fiqh research",
+      "Connects hadith databases with legal reasoning"
+    ]
+  },
+  {
+    "id": "radd-al-muhtar",
+    "title": "Radd al-Muhtar",
+    "title_ar": "رد المحتار",
+    "authorId": "ibn-abidin",
+    "discipline": "Legal Edicts",
+    "writtenHijri": 1240,
+    "writtenGregorian": 1824,
+    "studiedStage": "Year 4 · Iftaa",
+    "summary": "A comprehensive digest of late Hanafi fatawa contextualized for Ottoman courts.",
+    "highlights": [
+      "Used in iftaa workshops for case practice",
+      "Demonstrates how to weigh custom and necessity"
+    ]
+  },
+  {
+    "id": "bihishti-zewar",
+    "title": "Bihishti Zewar",
+    "title_ar": "بہشتی زیور",
+    "authorId": "thanwi",
+    "discipline": "Practical Fiqh",
+    "writtenHijri": 1330,
+    "writtenGregorian": 1912,
+    "studiedStage": "Community Track",
+    "summary": "An accessible manual translating Hanafi law and spirituality into everyday guidance.",
+    "highlights": [
+      "Capstone assignment pairs rulings with pastoral counseling",
+      "Shows how classical fiqh animates family and social life"
+    ]
+  },
+{
+  "id": "al-asl",
+  "title": "al-Aṣl",
+  "title_ar": "الأصل",
+  "authorId": "imam-muhammad-al-shaybani",
+  "discipline": "Fiqh",
+  "writtenHijri": 189,
+  "writtenGregorian": 805,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "Authored by Imām Muḥammad al-Shaybānī, *al-Aṣl* (also known as *al-Mabsūṭ al-Qadīm*) is the earliest comprehensive codification of Hanafi jurisprudence, preserving the legal reasoning of Imām Abū Ḥanīfah and his foremost students.",
+  "highlights": [
+    "Forms the bedrock of the Hanafi legal corpus and methodology",
+    "Documents the earliest juristic debates of the school with evidences",
+    "Essential for tracing the evolution of legal principles in fiqh development"
+  ]
+},
+{
+  "id": "al-bahr-al-raiq",
+  "title": "al-Baḥr al-Rāʾiq",
+  "title_ar": "البحر الرائق شرح كنز الدقائق",
+  "authorId": "ibn-nujaym",
+  "discipline": "Fiqh",
+  "writtenHijri": 970,
+  "writtenGregorian": 1563,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A detailed commentary by Ibn Nujaym on *Kanz al-Daqāʾiq*, offering expansive legal analysis and discussion on variant opinions within the Hanafi school. It stands as a reference for advanced legal comparison and reasoning.",
+  "highlights": [
+    "Integrates juristic discussion with practical application in iftāʾ",
+    "Explores principles of custom (ʿurf) and necessity (ḍarūrah)",
+    "Essential for tracing late Hanafi thought and jurisprudential refinement"
+  ]
+},
+{
+  "id": "al-bidayah-min-al-kifayah-fi-al-hidayah",
+  "title": "al-Bidāyah min al-Kifāyah fī al-Hidāyah",
+  "title_ar": "البداية من الكفاية في الهداية",
+  "authorId": "mulla-ali-al-qari",
+  "discipline": "Theology",
+  "writtenHijri": 1014,
+  "writtenGregorian": 1605,
+  "studiedStage": "Year 3 · Advanced Theology",
+  "summary": "A commentary by Mullā ʿAlī al-Qārī expanding upon theological discussions from earlier creed manuals, particularly the *ʿAqāʾid al-Nasafiyyah*, with clarifications rooted in the Māturīdī framework.",
+  "highlights": [
+    "Clarifies key theological distinctions with concise reasoning",
+    "Balances scholastic discourse with devotional orientation",
+    "Forms a preparatory bridge to *Sharḥ al-ʿAqāʾid al-Nasafiyyah*"
+  ]
+},
+{
+  "id": "al-fatawa-al-hindiyyah",
+  "title": "al-Fatāwā al-Hindiyyah",
+  "title_ar": "الفتاوى الهندية",
+  "authorId": "committee-of-indian-hanafi-scholars",
+  "discipline": "Fiqh",
+  "writtenHijri": 1069,
+  "writtenGregorian": 1659,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "Commissioned under Mughal Emperor Aurangzeb, this multi-volume compendium consolidates the authoritative legal opinions of the Hanafi school, arranged systematically across all fields of law.",
+  "highlights": [
+    "Synthesizes rulings from classical and post-classical Hanafi authorities",
+    "Served as the official legal code of the Mughal Empire",
+    "Used for fatwā drafting and cross-referencing in higher fiqh research"
+  ]
+},
+{
+  "id": "al-hidayah-sharh-bidayat-al-mubtadi",
+  "title": "al-Hidāyah Sharḥ Bidāyat al-Mubtadī",
+  "title_ar": "الهداية شرح بداية المبتدي",
+  "authorId": "al-marghinani",
+  "discipline": "Fiqh",
+  "writtenHijri": 568,
+  "writtenGregorian": 1173,
+  "studiedStage": "Year 4 · Specialization Fiqh",
+  "summary": "The magnum opus of Burhān al-Dīn al-Marghīnānī, this text harmonizes legal rulings with evidences and juristic commentary, serving as the primary teaching text of Hanafi law across the Muslim world.",
+  "highlights": [
+    "Combines concise fiqh rulings with supporting proofs and rationale",
+    "Forms the backbone of the Dars Niẓāmī legal curriculum",
+    "Explored comparatively with commentaries like *Fatḥ al-Qadīr*"
+  ]
+},
+{
+  "id": "al-jami-li-ahkam-al-quran-al-qurtubi",
+  "title": "al-Jāmiʿ li-Aḥkām al-Qurʾān (al-Qurṭubī)",
+  "title_ar": "الجامع لأحكام القرآن",
+  "authorId": "al-qurtubi",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 671,
+  "writtenGregorian": 1273,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A foundational tafsīr by Imām al-Qurṭubī focusing on the legal, linguistic, and ethical rulings derived from the Qurʾān. It integrates fiqh, tafsīr, and grammar into a unified interpretive framework.",
+  "highlights": [
+    "Centers on deriving practical rulings (aḥkām) from verses",
+    "Balances linguistic analysis with juristic application",
+    "Standard reference for Qurʾānic fiqh and applied exegesis"
+  ]
+},
+{
+  "id": "al-kashshaf-al-zamakhshari",
+  "title": "al-Kashshāf (al-Zamakhsharī)",
+  "title_ar": "الكشاف عن حقائق غوامض التنزيل",
+  "authorId": "al-zamakhshari",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 538,
+  "writtenGregorian": 1144,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A masterful tafsīr by al-Zamakhsharī renowned for its linguistic brilliance and rhetorical depth, presenting a Muʿtazilī-influenced analysis of Qurʾānic structure and eloquence.",
+  "highlights": [
+    "Celebrated for its unparalleled linguistic and grammatical precision",
+    "Central reference for Arabic rhetoric and Qurʾānic iʿjāz",
+    "Studied critically alongside Sunni commentaries for theological balance"
+  ]
+},
+{
+  "id": "al-mabsut",
+  "title": "al-Mabsūṭ",
+  "title_ar": "المبسوط",
+  "authorId": "al-sarakhsi",
+  "discipline": "Fiqh",
+  "writtenHijri": 483,
+  "writtenGregorian": 1090,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A monumental exposition of Hanafi jurisprudence by Imām al-Sarakhsī, composed from memory during his imprisonment, covering legal principles, derivations, and judicial applications.",
+  "highlights": [
+    "Encapsulates the mature reasoning of the early Hanafi jurists",
+    "Synthesizes rulings with their methodological underpinnings",
+    "A cornerstone reference for advanced comparative fiqh analysis"
+  ]
+},
+{
+  "id": "al-mughni-fi-dabt-asma-al-rijal",
+  "title": "Al-Mughnī fī Ḍabṭ Asmāʾ al-Rijāl",
+  "title_ar": "المغني في ضبط أسماء الرجال",
+  "authorId": "al-mizzi",
+  "discipline": "Hadith",
+  "writtenHijri": 742,
+  "writtenGregorian": 1341,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "A biographical and linguistic reference by al-Mizzī providing detailed pronunciation and identification of narrators’ names found in hadith collections, aiding precision in transmission chains.",
+  "highlights": [
+    "Ensures accuracy in narrator name vocalization and lineage",
+    "Complements *Tahdhīb al-Kamāl* as a reference for rijāl studies",
+    "Used to train students in isnād correctness and narrator recognition"
+  ]
+},
+{
+  "id": "al-mukhtar-lil-fatwa",
+  "title": "al-Mukhtār lil-Fatwá",
+  "title_ar": "المختار للفتوى",
+  "authorId": "abdallah-al-mawsili",
+  "discipline": "Fiqh",
+  "writtenHijri": 683,
+  "writtenGregorian": 1284,
+  "studiedStage": "Year 3 · Advanced Fiqh",
+  "summary": "A concise Hanafi legal manual by ʿAbd Allāh al-Mawṣilī outlining rulings in practical jurisprudence, later serving as the basis for *al-Ikhtiyār li-Taʿlīl al-Mukhtār*.",
+  "highlights": [
+    "Covers major areas of worship, transactions, and personal law",
+    "Balances brevity with applied juristic clarity",
+    "Commonly used as an intermediate text before *al-Hidāyah*"
+  ]
+},
+{
+  "id": "al-muhit-al-burhani",
+  "title": "al-Muḥīṭ al-Burhānī",
+  "title_ar": "المحيط البرهاني في الفقه النعماني",
+  "authorId": "burhan-al-din-al-mahboobi",
+  "discipline": "Fiqh",
+  "writtenHijri": 616,
+  "writtenGregorian": 1219,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A comprehensive Hanafi legal encyclopedia by Burhān al-Dīn al-Maḥbūbī, gathering and systematizing rulings, evidences, and scholarly opinions across classical sources.",
+  "highlights": [
+    "Expands on earlier foundational works like *al-Aṣl* and *al-Mabsūṭ*",
+    "A key resource for tracing juristic precedent and derivation",
+    "Used for deep reference in advanced legal research and fatwā training"
+  ]
+},
+{
+  "id": "al-qawaid-al-fiqhiyyah-min-al-majallah",
+  "title": "al-Qawāʿid al-Fiqhiyyah min al-Majallah",
+  "title_ar": "القواعد الفقهية من المجلة",
+  "authorId": "committee-of-ottoman-scholars",
+  "discipline": "Fiqh",
+  "writtenHijri": 1286,
+  "writtenGregorian": 1869,
+  "studiedStage": "Year 4 · Specialization Fiqh",
+  "summary": "A codified set of Hanafi legal maxims extracted from the Ottoman *Majallah al-Aḥkām al-ʿAdliyyah*, serving as a bridge between classical fiqh and modern legal systems.",
+  "highlights": [
+    "Systematically presents over 100 foundational fiqh principles",
+    "Applies Hanafi jurisprudence to contemporary legal codification",
+    "Used to train students in applying qawāʿid to real-world rulings"
+  ]
+},
+{
+  "id": "al-tafsir-al-kabir-al-razi",
+  "title": "al-Tafsīr al-Kabīr (al-Rāzī)",
+  "title_ar": "التفسير الكبير",
+  "authorId": "fakhr-al-din-al-razi",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 606,
+  "writtenGregorian": 1209,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A monumental exegetical work by Fakhr al-Dīn al-Rāzī, integrating theological, philosophical, and linguistic insights to explore the multilayered meanings of the Qurʾān.",
+  "highlights": [
+    "Combines tafsīr, kalām, and logic in an encyclopedic approach",
+    "Known for its deep rational inquiry and intellectual rigor",
+    "Encourages critical engagement with both text and context"
+  ]
+},
+{
+  "id": "al-tahrir-wa-al-tanwir-ibn-ashur",
+  "title": "al-Taḥrīr wa-al-Tanwīr (Ibn ʿĀshūr)",
+  "title_ar": "التحرير والتنوير",
+  "authorId": "ibn-ashur",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 1393,
+  "writtenGregorian": 1973,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A comprehensive modern tafsīr by Shaykh Muḥammad al-Ṭāhir ibn ʿĀshūr of Tunisia, emphasizing linguistic precision, rhetorical beauty, and contextual interpretation within Qurʾānic discourse.",
+  "highlights": [
+    "Integrates classical tafsīr with modern hermeneutical approaches",
+    "Focuses on Qurʾānic coherence and moral objectives (maqāṣid)",
+    "Bridges classical Arabic rhetoric with contemporary relevance"
+  ]
+},
+{
+  "id": "anwar-al-tanzil-al-baydawi",
+  "title": "Anwār al-Tanzīl (al-Bayḍāwī)",
+  "title_ar": "أنوار التنزيل وأسرار التأويل",
+  "authorId": "al-baydawi",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 685,
+  "writtenGregorian": 1286,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A classical tafsīr by al-Bayḍāwī that distills al-Zamakhsharī’s linguistic brilliance while purifying it from Muʿtazilī influence. It remains a central reference for Arabic eloquence and theological soundness.",
+  "highlights": [
+    "Balances grammatical precision with orthodox theology",
+    "Foundational text for studying Qurʾānic eloquence and rhetoric",
+    "Regularly read alongside *al-Kashshāf* for comparative analysis"
+  ]
+},
+{
+  "id": "badai-al-sanaai",
+  "title": "Badāʾiʿ al-Ṣanāʾiʿ",
+  "title_ar": "بدائع الصنائع في ترتيب الشرائع",
+  "authorId": "al-kasani",
+  "discipline": "Fiqh",
+  "writtenHijri": 587,
+  "writtenGregorian": 1191,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "An encyclopedic Hanafi legal text by ʿAlāʾ al-Dīn al-Kāsānī, distinguished by its systematic arrangement and analytical depth in presenting rulings and their evidences.",
+  "highlights": [
+    "Comprehensive in scope, covering all chapters of worship and law",
+    "Presents both primary evidences and juristic reasoning",
+    "A model of structured legal exposition in advanced fiqh study"
+  ]
+},
+{
+  "id": "bidayat-al-mujtahid-wa-nihayat-al-muqtasid",
+  "title": "Bidāyat al-Mujtahid wa-Nihāyat al-Muqtaṣid",
+  "title_ar": "بداية المجتهد ونهاية المقتصد",
+  "authorId": "ibn-rushd",
+  "discipline": "Fiqh",
+  "writtenHijri": 595,
+  "writtenGregorian": 1199,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A seminal comparative fiqh manual by Imām Ibn Rushd al-Ḥafīd, outlining major juristic positions across the four madhāhib with an analytical focus on the reasoning behind their divergences.",
+  "highlights": [
+    "Emphasizes juristic reasoning (taʿlīl) behind differing opinions",
+    "Bridges the methodologies of legal theory and applied fiqh",
+    "Serves as a cornerstone for understanding comparative jurisprudence"
+  ]
+},
+{
+  "id": "durus-al-balagha",
+  "title": "Durūs al-Balāghah",
+  "title_ar": "دروس البلاغة",
+  "authorId": "hashimi",
+  "discipline": "Arabic",
+  "writtenHijri": 1330,
+  "writtenGregorian": 1912,
+  "studiedStage": "Year 3 · Advanced Arabic",
+  "summary": "A concise and pedagogically structured textbook on Arabic rhetoric (balāghah) authored by Sayyid Aḥmad al-Hāshimī, covering the sciences of maʿānī, bayān, and badīʿ with examples from classical literature.",
+  "highlights": [
+    "Simplifies complex rhetorical concepts for intermediate learners",
+    "Integrates examples from Qurʾān, poetry, and Arabic prose",
+    "Forms the foundation for later study of *al-Jawāhir al-Balāghah*"
+  ]
+},
+{
+  "id": "fath-al-qadir",
+  "title": "Fatḥ al-Qadīr",
+  "title_ar": "فتح القدير",
+  "authorId": "ibn-al-humam",
+  "discipline": "Fiqh",
+  "writtenHijri": 861,
+  "writtenGregorian": 1457,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A critical super-commentary on *al-Hidāyah* by Imām Ibn al-Humām, merging precise legal exposition with deep evidential analysis across the madhāhib. It is known for its balance of rational argument and textual fidelity.",
+  "highlights": [
+    "Explains legal reasoning with supporting proofs from hadith and qiyās",
+    "Compares Hanafi positions with those of other schools",
+    "A reference text for advanced research in fiqh methodology"
+  ]
+},
+{
+  "id": "ithaf-al-maharah",
+  "title": "Itḥāf al-Maharah",
+  "title_ar": "إتحاف المهرة بزوائد المسانيد العشرة",
+  "authorId": "ibn-hajar-al-asqalani",
+  "discipline": "Hadith",
+  "writtenHijri": 852,
+  "writtenGregorian": 1448,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "A multi-volume compilation by Ibn Ḥajar al-ʿAsqalānī collecting additional narrations (zawāʾid) from ten major musnads, offering insight into transmission breadth and narrator intersections.",
+  "highlights": [
+    "Documents hadiths absent from the six canonical collections",
+    "A valuable reference for hadith comparison and isnād analysis",
+    "Trains students in identifying narrative patterns across musnads"
+  ]
+},
+{
+  "id": "izhar-al-asrar",
+  "title": "Iẓhār al-Asrār",
+  "title_ar": "إظهار الأسرار",
+  "authorId": "abd-al-ghafur-al-lari",
+  "discipline": "Arabic",
+  "writtenHijri": 970,
+  "writtenGregorian": 1563,
+  "studiedStage": "Year 3 · Advanced Arabic",
+  "summary": "A classical grammatical treatise serving as a commentary on *Kāfiyah* of Ibn al-Ḥājib, widely taught for its clarity, precision, and treatment of advanced syntactic structures in Arabic grammar.",
+  "highlights": [
+    "Explains complex grammatical points with pedagogical clarity",
+    "Bridges intermediate nahw study with higher syntactic theory",
+    "Forms part of the advanced grammar curriculum before *Sharḥ Qaṭr al-Nadā*"
+  ]
+},
+{
+  "id": "jami-al-tirmidhi",
+  "title": "Jāmiʿ al-Tirmidhī",
+  "title_ar": "جامع الترمذي",
+  "authorId": "imam-al-tirmidhi",
+  "discipline": "Hadith",
+  "writtenHijri": 279,
+  "writtenGregorian": 892,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "Compiled by Imām al-Tirmidhī, this collection is one of the six canonical books of ḥadīth, uniquely combining transmission with commentary on authenticity, juristic application, and differences of opinion.",
+  "highlights": [
+    "Distinguishes hadith grades with critical commentary on reliability",
+    "Links narrations to legal schools and juristic implications",
+    "Highly valued for its methodological balance between hadith and fiqh"
+  ]
+},
+{
+  "id": "kalila-wa-dimna",
+  "title": "Kalīla wa Dimna",
+  "title_ar": "كليلة ودمنة",
+  "authorId": "ibn-al-muqaffa",
+  "discipline": "Arabic",
+  "writtenHijri": 133,
+  "writtenGregorian": 750,
+  "studiedStage": "Year 4 · Specialization Arabic",
+  "summary": "A classical collection of moral fables translated and adapted into Arabic by Ibn al-Muqaffaʿ from the original Sanskrit *Panchatantra*. It serves as a model of refined Arabic prose and rhetorical elegance.",
+  "highlights": [
+    "Demonstrates mastery of Arabic narrative and stylistic devices",
+    "Used for advanced training in rhetoric, grammar, and composition",
+    "Explores themes of governance, morality, and wisdom through allegory"
+  ]
+},
+{
+  "id": "mabadi-al-usul",
+  "title": "Mabādiʾ al-Uṣūl",
+  "title_ar": "مبادئ الأصول",
+  "authorId": "abd-al-aziz-al-bukhari",
+  "discipline": "Fiqh",
+  "writtenHijri": 730,
+  "writtenGregorian": 1330,
+  "studiedStage": "Year 3 · Advanced Fiqh",
+  "summary": "An introductory primer in uṣūl al-fiqh summarizing the foundational principles of legal derivation in the Hanafi school. It is often the student’s first formal engagement with legal methodology.",
+  "highlights": [
+    "Introduces key principles of textual interpretation and analogy (qiyās)",
+    "Serves as a gateway to advanced uṣūl works like *Manār al-Anwār*",
+    "Emphasizes the rational structure underlying Hanafi legal reasoning"
+  ]
+},
+{
+  "id": "maintaining-the-meaning",
+  "title": "Maintaining the Meaning",
+  "title_ar": "المحافظة على المعنى",
+  "authorId": "dr-abdul-haleem",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 1440,
+  "writtenGregorian": 2019,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A modern academic text exploring the translation, exegesis, and linguistic preservation of Qurʾānic meaning in English. It bridges classical tafsīr traditions with contemporary hermeneutical discourse.",
+  "highlights": [
+    "Analyzes challenges in Qurʾān translation and semantic fidelity",
+    "Engages modern linguistic theory with traditional exegesis",
+    "Used to introduce comparative tafsīr and translation methodology"
+  ]
+},
+{
+  "id": "manar-al-anwar-fi-usul-al-fiqh",
+  "title": "Manār al-Anwār fī Uṣūl al-Fiqh",
+  "title_ar": "منار الأنوار في أصول الفقه",
+  "authorId": "nasafi",
+  "discipline": "Fiqh",
+  "writtenHijri": 710,
+  "writtenGregorian": 1310,
+  "studiedStage": "Year 4 · Specialization Fiqh",
+  "summary": "A concise and structured manual on Hanafi legal theory by Imām al-Nasafī, focusing on the principles governing derivation of rulings, evidences, and juristic reasoning.",
+  "highlights": [
+    "Summarizes the central tenets of Hanafi uṣūl methodology",
+    "Forms the basis for later commentaries like *Nūr al-Anwār*",
+    "Bridges textual theory with juristic application and logic"
+  ]
+},
+{
+  "id": "mishkat-al-masabih",
+  "title": "Mishkāt al-Maṣābīḥ",
+  "title_ar": "مشکاة المصابیح",
+  "authorId": "al-khatib-al-tabrizi",
+  "discipline": "Hadith",
+  "writtenHijri": 737,
+  "writtenGregorian": 1337,
+  "studiedStage": "Year 3 · Advanced Hadith",
+  "summary": "A comprehensive ḥadīth compilation by al-Khaṭīb al-Tabrīzī, expanding upon al-Baghawī’s *Maṣābīḥ al-Sunnah* by adding sources, classifications, and references. It serves as a pedagogical bridge between foundational and canonical ḥadīth study.",
+  "highlights": [
+    "Organized by thematic chapters combining ritual, ethics, and creed",
+    "Adds isnād classifications distinguishing ṣaḥīḥ, ḥasan, and ḍaʿīf reports",
+    "Forms the preparatory stage before studying the canonical six books"
+  ]
+},
+{
+  "id": "mukhtasar-minhaj-al-qasidin",
+  "title": "Mukhtaṣar Minhāj al-Qāṣidīn",
+  "title_ar": "مختصر منهاج القاصدين",
+  "authorId": "ibn-qudamah",
+  "discipline": "Tazkiyah",
+  "writtenHijri": 620,
+  "writtenGregorian": 1223,
+  "studiedStage": "Year 5 · Capstone Tazkiyah",
+  "summary": "An abridgment of Ibn al-Jawzī’s *Minhāj al-Qāṣidīn*, itself a reworking of al-Ghazālī’s *Iḥyāʾ ʿUlūm al-Dīn*. This text distills the core teachings of spiritual refinement, ethics, and purification of the heart in practical form.",
+  "highlights": [
+    "Combines ethics, psychology, and spiritual discipline in balanced measure",
+    "Removes weak narrations while preserving the essence of al-Ghazālī’s work",
+    "Studied as a guide for applied spirituality in advanced moral theology"
+  ]
+},
+{
+  "id": "muwatta-malik",
+  "title": "Muwaṭṭaʾ Mālik",
+  "title_ar": "موطأ الإمام مالك",
+  "authorId": "imam-malik",
+  "discipline": "Hadith",
+  "writtenHijri": 179,
+  "writtenGregorian": 795,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "Compiled by Imām Mālik ibn Anas, the *Muwaṭṭaʾ* is one of the earliest and most influential ḥadīth collections, blending prophetic traditions with the legal practice of the people of Madīnah. It bridges early fiqh and ḥadīth methodology.",
+  "highlights": [
+    "Among the first structured compilations of hadith and legal precedent",
+    "Prioritizes Medinan practice (ʿamal ahl al-Madīnah) as a source of law",
+    "Forms a key comparative text in understanding early legal development"
+  ]
+},
+{
+  "id": "nuzhat-al-nazar-fi-tawdih-nukhbat-al-fikr",
+  "title": "Nuzhat al-Naẓar fī Tawḍīḥ Nukhbat al-Fikr",
+  "title_ar": "نزهة النظر في توضيح نخبة الفكر",
+  "authorId": "ibn-hajar-al-asqalani",
+  "discipline": "Hadith",
+  "writtenHijri": 852,
+  "writtenGregorian": 1448,
+  "studiedStage": "Year 3 · Advanced Hadith",
+  "summary": "A concise commentary by Imām Ibn Ḥajar al-ʿAsqalānī on his own primer *Nukhbat al-Fikr*, this work systematizes the principles of hadith classification, authenticity evaluation, and terminology of the muhaddithūn.",
+  "highlights": [
+    "Defines key categories such as ṣaḥīḥ, ḥasan, and ḍaʿīf with examples",
+    "Explains the structure of isnād and matn analysis",
+    "Serves as the foundational manual for ʿulūm al-ḥadīth studies in intermediate years"
+  ]
+},
+{
+  "id": "radd-al-muhtar",
+  "title": "Radd al-Muḥtār",
+  "title_ar": "رد المحتار على الدر المختار",
+  "authorId": "ibn-abidin",
+  "discipline": "Fiqh",
+  "writtenHijri": 1252,
+  "writtenGregorian": 1836,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A monumental commentary by Ibn ʿĀbidīn on *al-Durr al-Mukhtār*, this work is the definitive reference for late Hanafi jurisprudence, synthesizing centuries of legal rulings and contextual applications.",
+  "highlights": [
+    "Primary source for iftāʾ and judicial rulings in the Ottoman era",
+    "Integrates custom (ʿurf) and necessity (ḍarūrah) into Hanafi reasoning",
+    "Forms the basis for modern-day fatwā derivation and comparative analysis"
+  ]
+},
+{
+  "id": "sharh-al-wiqayah",
+  "title": "Sharḥ al-Wiqāyah",
+  "title_ar": "شرح الوقاية",
+  "authorId": "mahmud-al-mawsili",
+  "discipline": "Fiqh",
+  "writtenHijri": 683,
+  "writtenGregorian": 1284,
+  "studiedStage": "Year 3 · Advanced Fiqh",
+  "summary": "A detailed exposition by Maḥmūd al-Mawṣilī on his own abridgment *al-Wiqāyah*, serving as a bridge between intermediate and advanced Hanafi legal studies by combining clarity, brevity, and juristic precision.",
+  "highlights": [
+    "Explains fiqh rulings with textual and evidential foundations",
+    "Used as a prelude to studying *al-Hidāyah* in advanced Hanafi fiqh",
+    "Models the pedagogical transition from summary texts to analytical commentaries"
+  ]
+},
+{
+  "id": "sharh-al-aqaid-al-nasafiyyah",
+  "title": "Sharḥ al-ʿAqāʾid al-Nasafiyyah",
+  "title_ar": "شرح العقائد النسفية",
+  "authorId": "al-taftazani",
+  "discipline": "Theology",
+  "writtenHijri": 792,
+  "writtenGregorian": 1390,
+  "studiedStage": "Year 5 · Capstone Theology",
+  "summary": "A seminal commentary by Saʿd al-Dīn al-Taftāzānī on Imām al-Nasafī’s *ʿAqīdah*, this work represents a mature synthesis of Māturīdī kalām, engaging Avicennian philosophy and Ashʿarī discourse with logical precision.",
+  "highlights": [
+    "Clarifies foundational Māturīdī positions through dialectical reasoning",
+    "Bridges classical kalām with later philosophical critique",
+    "Used as the capstone text for advanced theology and logic integration"
+  ]
+},
+{
+  "id": "sharh-maani-al-athar",
+  "title": "Sharḥ Maʿānī al-Āthār",
+  "title_ar": "شرح معاني الآثار",
+  "authorId": "imam-al-tahawi",
+  "discipline": "Hadith",
+  "writtenHijri": 321,
+  "writtenGregorian": 933,
+  "studiedStage": "Year 5 · Capstone Hadith",
+  "summary": "An analytical ḥadīth collection by Imām al-Ṭaḥāwī arranging narrations according to fiqh chapters to reconcile apparently conflicting reports and demonstrate the coherence of Hanafi legal reasoning.",
+  "highlights": [
+    "Explores the intersection of hadith interpretation and fiqh methodology",
+    "Resolves textual contradictions within a juristic framework",
+    "Serves as a key reference for applied ḥadīth reasoning in legal contexts"
+  ]
+},
+{
+  "id": "sharh-uqud-rasm-al-mufti",
+  "title": "Sharḥ ʿUqūd Rasm al-Muftī",
+  "title_ar": "شرح عقود رسم المفتي",
+  "authorId": "ibn-abidin",
+  "discipline": "Fiqh",
+  "writtenHijri": 1252,
+  "writtenGregorian": 1836,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A detailed commentary by Ibn ʿĀbidīn on al-Ḥaṣkafī’s manual *ʿUqūd Rasm al-Muftī*, clarifying the principles, etiquette, and procedures governing the issuing of fatwā within the Hanafi tradition.",
+  "highlights": [
+    "Defines the muftī’s role and boundaries in legal authority",
+    "Outlines the structure of valid fatwā formulation",
+    "Forms a paired study with *Uṣūl al-Iftāʾ wa-Ādābuh* in advanced iftāʾ training"
+  ]
+},
+{
+  "id": "siyar-alam-al-nubala",
+  "title": "Siyar Aʿlām al-Nubalāʾ",
+  "title_ar": "سير أعلام النبلاء",
+  "authorId": "al-dhahabi",
+  "discipline": "Hadith",
+  "writtenHijri": 748,
+  "writtenGregorian": 1347,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "A monumental biographical collection by Imām al-Dhahabī chronicling the lives, virtues, and contributions of notable figures in Islamic history — from the Companions to later scholars.",
+  "highlights": [
+    "Combines hadith narration, biography, and moral reflection",
+    "Valued for its balance between historical detail and spiritual insight",
+    "Serves as a primary reference in rijāl and tarājim literature"
+  ]
+},
+{
+  "id": "sunan-al-nasai",
+  "title": "Sunan al-Nasāʾī",
+  "title_ar": "سنن النسائي",
+  "authorId": "imam-al-nasai",
+  "discipline": "Hadith",
+  "writtenHijri": 303,
+  "writtenGregorian": 915,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "One of the six canonical hadith collections, compiled by Imām al-Nasāʾī with a focus on legal traditions and chain precision. Distinguished for its methodological rigor and cautious authentication.",
+  "highlights": [
+    "Known for its strict criteria in narrator acceptance",
+    "Divided into al-Sunan al-Ṣughrā and al-Sunan al-Kubrā versions",
+    "Forms part of the Kutub al-Sittah studied in the advanced hadith curriculum"
+  ]
+},
+{
+  "id": "sunan-ibn-majah",
+  "title": "Sunan Ibn Mājah",
+  "title_ar": "سنن ابن ماجه",
+  "authorId": "imam-ibn-majah",
+  "discipline": "Hadith",
+  "writtenHijri": 273,
+  "writtenGregorian": 887,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "The sixth of the canonical hadith compilations, collected by Imām Ibn Mājah. It includes unique narrations and chapters complementing the other five major collections.",
+  "highlights": [
+    "Adds unique narrations not found in the other five canonical works",
+    "Organized thematically by jurisprudential subject",
+    "Important for understanding the broader scope of hadith transmission"
+  ]
+},
+{
+  "id": "tabyin-al-haqaiq",
+  "title": "Tabyīn al-Ḥaqāʾiq",
+  "title_ar": "تبيين الحقائق شرح كنز الدقائق",
+  "authorId": "al-zayla'i",
+  "discipline": "Fiqh",
+  "writtenHijri": 743,
+  "writtenGregorian": 1343,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "An authoritative commentary on *Kanz al-Daqāʾiq* by ʿUthmān ibn ʿAlī al-Zaylaʿī, offering precise analysis of Hanafi legal proofs, textual variants, and juristic methodology.",
+  "highlights": [
+    "Essential reference for tracing legal reasoning in classical Hanafi works",
+    "Balances textual precision with practical juristic outcomes",
+    "Forms a critical layer in the advanced study of fiqh comparison and fatwa-writing"
+  ]
+},
+{
+  "id": "tafsir-al-jalalayn",
+  "title": "Tafsīr al-Jalālayn",
+  "title_ar": "تفسير الجلالين",
+  "authorId": "jalal-al-din-al-mahalli-and-jalal-al-din-al-suyuti",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 870,
+  "writtenGregorian": 1465,
+  "studiedStage": "Year 3 · Advanced Qur'an Studies",
+  "summary": "A concise yet masterful Qurʾānic commentary jointly authored by Jalāl al-Dīn al-Maḥallī and his student Jalāl al-Dīn al-Suyūṭī, renowned for its linguistic clarity and direct exposition of meaning.",
+  "highlights": [
+    "Provides a succinct, word-for-word explanation ideal for intermediate tafsīr study",
+    "Emphasizes grammar, syntax, and rhetorical elegance",
+    "Commonly read early in the tafsīr curriculum for linguistic precision"
+  ]
+},
+{
+  "id": "tafsir-al-quran-al-azim-ibn-kathir",
+  "title": "Tafsīr al-Qurʾān al-ʿAẓīm (Ibn Kathīr)",
+  "title_ar": "تفسير القرآن العظيم",
+  "authorId": "ibn-kathir",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 774,
+  "writtenGregorian": 1373,
+  "studiedStage": "Year 4 · Specialization Qur'an Studies",
+  "summary": "A comprehensive tafsīr by Imām Ibn Kathīr integrating Qurʾānic interpretation with Prophetic narrations, companion opinions, and linguistic reasoning—serving as a pillar of traditional exegesis.",
+  "highlights": [
+    "Emphasizes tafsīr bi’l-maʾthūr (interpretation through transmitted reports)",
+    "Bridges hadith and tafsīr sciences with cross-referenced narrations",
+    "Forms a cornerstone for exegetical comparison with rationalist tafsīr works"
+  ]
+},
+{
+  "id": "tahdhib-al-kamal-fi-asma-al-rijal",
+  "title": "Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl",
+  "title_ar": "تهذيب الكمال في أسماء الرجال",
+  "authorId": "al-mizzi",
+  "discipline": "Hadith",
+  "writtenHijri": 742,
+  "writtenGregorian": 1341,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "A monumental biographical encyclopedia by al-Mizzī detailing the narrators of the Six Canonical Books of Ḥadīth, meticulously documenting chains of transmission, reliability, and scholarly evaluation.",
+  "highlights": [
+    "Primary reference for narrator evaluation (ʿilm al-rijāl)",
+    "Cross-references all major hadith collections and critics’ opinions",
+    "Essential for understanding sanad reliability in higher hadith methodology"
+  ]
+},
+{
+  "id": "tashil-al-jazariyyah",
+  "title": "Tashīl al-Jazariyyah",
+  "title_ar": "تسهيل الجزرية",
+  "authorId": "ibn-al-jazari",
+  "discipline": "Qur'an Studies",
+  "writtenHijri": 833,
+  "writtenGregorian": 1429,
+  "studiedStage": "Year 3 · Advanced Qur'an Studies",
+  "summary": "An accessible commentary and simplification of Ibn al-Jazarī’s celebrated poem *al-Muqaddimah al-Jazariyyah*, elaborating the rules of Qurʾānic recitation (tajwīd) with pedagogical clarity.",
+  "highlights": [
+    "Explains tajwīd principles through poetic mnemonic devices",
+    "Bridges classical articulation rules with modern pedagogy",
+    "Used in advanced tilāwah training for mastery of recitation precision"
+  ]
+},
+{
+  "id": "tuhfat-al-ashraf",
+  "title": "Tuḥfat al-Ashrāf",
+  "title_ar": "تحفة الأشراف بمعرفة الأطراف",
+  "authorId": "al-mizzi",
+  "discipline": "Hadith",
+  "writtenHijri": 742,
+  "writtenGregorian": 1341,
+  "studiedStage": "Year 4 · Specialization Hadith",
+  "summary": "A comprehensive index by al-Mizzī mapping the narrations of the Six Canonical Books by companion and chain order, designed to facilitate cross-referencing and isnād research.",
+  "highlights": [
+    "Serves as a concordance for locating hadith across major collections",
+    "Lays the foundation for advanced isnād analysis and comparison",
+    "Paired with Tahdhīb al-Kamāl for full-spectrum narrator study"
+  ]
+},
+{
+  "id": "usul-al-ifta-wa-adabuh",
+  "title": "Uṣūl al-Iftāʾ wa-Ādābuh",
+  "title_ar": "أصول الإفتاء وآدابه",
+  "authorId": "mufti-taqi-usmani",
+  "discipline": "Fiqh",
+  "writtenHijri": 1416,
+  "writtenGregorian": 1995,
+  "studiedStage": "Year 5 · Capstone Fiqh",
+  "summary": "A foundational manual by Mufti Muhammad Taqi Usmani outlining the principles, ethics, and methodologies of issuing legal verdicts (fatāwā) within the Hanafi school.",
+  "highlights": [
+    "Covers the moral and procedural responsibilities of the mufti",
+    "Clarifies the hierarchy of evidences and the scope of ijtihād and taqlīd",
+    "Used as a bridge between theoretical usūl and applied iftāʾ training"
+  ]
+},
+{
+  "id": "sahih-al-bukhari",
+  "title": "Ṣaḥīḥ al-Bukhārī",
+  "title_ar": "صحيح البخاري",
+  "authorId": "imam-al-bukhari",
+  "discipline": "Hadith",
+  "writtenHijri": 232,
+  "writtenGregorian": 846,
+  "studiedStage": "Year 5 · Capstone Hadith",
+  "summary": "The most authentic and revered collection of Prophetic traditions, compiled by Imām al-Bukhārī after rigorous verification through chains of transmission and matn analysis.",
+  "highlights": [
+    "Considered the most authentic book after the Qur’an in Sunni Islam",
+    "Arranged by jurisprudential themes linking hadith to fiqh application",
+    "Studied with detailed commentary to highlight isnād precision and juristic insight"
+  ]
+},
+{
+  "id": "sahih-muslim",
+  "title": "Ṣaḥīḥ Muslim",
+  "title_ar": "صحيح مسلم",
+  "authorId": "imam-muslim",
+  "discipline": "Hadith",
+  "writtenHijri": 261,
+  "writtenGregorian": 875,
+  "studiedStage": "Year 5 · Capstone Hadith",
+  "summary": "A canonical hadith collection by Imām Muslim ibn al-Ḥajjāj known for its meticulous arrangement and precision in transmission chains, forming the second most authentic source after Ṣaḥīḥ al-Bukhārī.",
+  "highlights": [
+    "Focuses on transmission reliability and thematic coherence",
+    "Preferred for its systematic structure and absence of repetition",
+    "Forms part of the core Dars Niẓāmī curriculum in advanced hadith study"
+  ]
+}
+]
